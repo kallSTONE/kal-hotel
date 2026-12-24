@@ -156,6 +156,27 @@ const commonsWebp = (filename) =>
   )}&w=1200&h=800&fit=cover&output=webp`;
 
 export const nearbySites = [
+  
+  {
+    name: {
+      en: 'Friendship Park',
+      am: 'የወዳጅነት ፓርክ',
+      had: 'Friendship Park',
+    },
+    desc: {
+      en: 'A modern urban recreational park with landscaped gardens, walking paths, fountains, green spaces, and relaxing outdoor areas. Perfect for families, couples, and visitors looking to unwind.',
+      am: 'ውብ የአትክልት ስፍራዎች፣ የእግር ጉዞ መንገዶች፣ ፏፏቴዎች እና የመዝናኛ ቦታዎች ያሉት ዘመናዊ ፓርክ።',
+      had: 'A modern park with gardens, fountains, and relaxing outdoor spaces.',
+    },
+    distance: 'Approx. 4 km',
+    image: commonsWebp('AddisView.jpg'),
+    Images: [
+      commonsWebp('AddisView.jpg'),
+      commonsWebp('AddisView (cropped).jpg'),
+      commonsWebp('Puesto de café etiope en el Parque de la Amistad 02.jpg'),
+    ],
+  },
+  
   {
     name: {
       en: 'African Union Headquarters',
@@ -214,25 +235,6 @@ export const nearbySites = [
     ],
   },
 
-  {
-    name: {
-      en: 'Friendship Park',
-      am: 'የወዳጅነት ፓርክ',
-      had: 'Friendship Park',
-    },
-    desc: {
-      en: 'A modern urban recreational park with landscaped gardens, walking paths, fountains, green spaces, and relaxing outdoor areas. Perfect for families, couples, and visitors looking to unwind.',
-      am: 'ውብ የአትክልት ስፍራዎች፣ የእግር ጉዞ መንገዶች፣ ፏፏቴዎች እና የመዝናኛ ቦታዎች ያሉት ዘመናዊ ፓርክ።',
-      had: 'A modern park with gardens, fountains, and relaxing outdoor spaces.',
-    },
-    distance: 'Approx. 4 km',
-    image: commonsWebp('AddisView.jpg'),
-    Images: [
-      commonsWebp('AddisView.jpg'),
-      commonsWebp('AddisView (cropped).jpg'),
-      commonsWebp('Puesto de café etiope en el Parque de la Amistad 02.jpg'),
-    ],
-  },
 
   {
     name: {
