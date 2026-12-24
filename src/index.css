@@ -1,39 +1,38 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:wght@400;500;600&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Noto+Sans+Ethiopic:wght@400;500;600;700&display=swap');
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 /* =====================================================
-   LEMA HOTEL — BRAND PALETTE
-   Warm Ivory & Dark Golden Luxury Theme
-   Inspired by classic Ethiopian luxury hospitality
+   KAL HOTEL — URBAN MINIMALIST PALETTE
+   Contemporary cosmopolitan boutique and suites
    ========================================================= */
 
 :root {
-  /* Brand — Dark Golden & Warm Bronze */
-  --navy: #7A5B14;
-  --navy-soft: #8B6508;
-  --navy-light: #9E7416;
-  --surface-dark: #1A1409;
-  --surface-dark-soft: #292010;
+  /* Reference palette */
+  --navy: #18222F;
+  --navy-soft: #4A5B68;
+  --navy-light: #66788A;
+  --surface-dark: #18222F;
+  --surface-dark-soft: #243445;
 
-  --gold: #C9A84C;
-  --gold-dark: #8B6508;
-  --gold-light: #E8C97A;
-  --champagne: #F5EED9;
+  --gold: #CBA373;
+  --gold-dark: #A98255;
+  --gold-light: #DDBF8D;
+  --champagne: #E7E1D2;
 
-  /* Neutrals — Dark Gold Text & Warm Ivory Surfaces */
-  --ink: #6B4E0B;
-  --muted: #856318;
-  --muted-light: #9C7828;
+  /* Neutrals */
+  --ink: #18222F;
+  --muted: #4A5B68;
+  --muted-light: #7A8994;
 
-  --paper: #FFFFFF;
-  --cream: #FAF6EB;
-  --cream-dark: #F3EAD3;
+  --paper: #FBFBF9;
+  --cream: #E7E1D2;
+  --cream-dark: #DAD2BF;
 
-  --line: rgba(201, 168, 76, 0.28);
-  --line-dark: rgba(154, 117, 48, 0.45);
+  --line: rgba(24, 34, 47, 0.12);
+  --line-dark: rgba(24, 34, 47, 0.24);
 
   /* Kept for compatibility with existing components */
   --green: #243e3a;
@@ -43,8 +42,8 @@
   --shadow-dark: 0 22px 54px rgba(26, 20, 9, 0.18);
 
   /* Typography */
-  --serif: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
-  --sans: 'Montserrat', 'DM Sans', Arial, sans-serif;
+  --serif: 'Montserrat', 'Noto Sans Ethiopic', Arial, sans-serif;
+  --sans: 'Montserrat', 'Noto Sans Ethiopic', Arial, sans-serif;
 }
 
 /* =========================================================
@@ -114,7 +113,7 @@ img {
 }
 
 ::selection {
-  background: var(--gold-light);
+  background: var(--gold);
   color: var(--navy);
 }
 
@@ -188,9 +187,9 @@ img {
 .footer-brand img {
   height: 42px;
   width: 42px;
-  object-fit: cover;
-  border-radius: 50%;
-  background: #fff;
+  object-fit: contain;
+  border-radius: 4px;
+  background: var(--navy);
 
   box-shadow:
     0 8px 24px rgba(107, 78, 11, 0.12);
@@ -274,8 +273,8 @@ img {
   background:
     linear-gradient(
       135deg,
-      #6B4E0B,
-      #8B6508
+      var(--navy),
+      var(--navy-soft)
     );
 
   color: #fff;
@@ -303,8 +302,8 @@ img {
   background:
     linear-gradient(
       135deg,
-      #5E4711,
-      #7A5B14
+      #243445,
+      #18222F
     );
 
   box-shadow:
@@ -2204,10 +2203,10 @@ img {
   background:
     linear-gradient(
       135deg,
-      #C9A84C,
-      #E8C97A
+      var(--gold),
+      var(--gold-light)
     );
-  color: #3F2D05;
+  color: var(--navy);
 
   box-shadow:
     0 12px 26px rgba(0, 0, 0, 0.24);
@@ -2217,10 +2216,10 @@ img {
   background:
     linear-gradient(
       135deg,
-      #B8934A,
-      #DFBA5F
+      var(--gold-dark),
+      var(--gold)
     );
-  color: #3F2D05;
+  color: var(--navy);
 }
 
 footer {
@@ -5969,10 +5968,10 @@ footer .footer-brand {
    ========================================================= */
 
 body.lem-home-redesign {
-  --lem-navy: #031527;
-  --lem-gold: #d4a64e;
-  --lem-gold-light: #f0c66d;
-  --lem-ivory: #eee9df;
+  --lem-navy: #18222F;
+  --lem-gold: #CBA373;
+  --lem-gold-light: #DDBF8D;
+  --lem-ivory: #E7E1D2;
   background: var(--lem-ivory);
 }
 

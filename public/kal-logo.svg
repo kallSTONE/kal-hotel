@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" role="img" aria-labelledby="title desc">
+  <title id="title">Kal Hotel</title>
+  <desc id="desc">Geometric K monogram with Kal Hotel wordmark</desc>
+  <rect width="360" height="360" rx="24" fill="#18222F"/>
+  <g fill="none" stroke="#FBFBF9" stroke-width="11" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M82 68V292"/>
+    <path d="M82 180L180 82"/>
+    <path d="M82 180L180 278"/>
+  </g>
+  <g fill="none" stroke="#CBA373" stroke-width="5" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M118 68V164L186 96"/>
+    <path d="M118 164L186 232"/>
+  </g>
+  <text x="180" y="292" fill="#FBFBF9" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="7">KAL</text>
+  <text x="180" y="324" fill="#CBA373" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="8">HOTEL</text>
+</svg>

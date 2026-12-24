@@ -94,7 +94,7 @@ export function Navbar({ onBook, chromeVisible }: { onBook: () => void; chromeVi
     <>
       <header className={`nav-wrap ${isHeroHeaderPage ? 'home-chrome' : ''} ${chromeVisible ? 'is-visible' : 'is-hidden'}`}>
         <Link className="brand" to="/">
-          <img src="/logo.png" alt="Kal Hotel Hossana" />
+          <img src="/kal-logo.svg" alt="Kal Hotel Hossana" />
           <span>{tr(t.nav.brand, lang)}</span>
         </Link>  
         <nav className={menuOpen ? 'nav-links mobile-visible' : 'nav-links'}> 
@@ -146,7 +146,7 @@ export function Footer({ onBook }: { onBook: () => void }) {
 
       <footer>
         <div className="footer-brand">
-          <img src="/image.png" alt="Kal Hotel" />
+          <img src="/kal-logo.svg" alt="Kal Hotel" />
           <span>ቃል ሆቴል<small>HOSSANA · ETHIOPIA</small></span>
         </div>
         <p>{tr(t.footer.tagline, lang)}</p>
