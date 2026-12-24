@@ -16,7 +16,7 @@ export default function About() {
             <p>{tr(t.about.historyP2, lang)}</p>
           </div>
           <div className="about-history-image">
-            <img src="/assets/Images/Coridor.jpg" alt="Lem Hotel lobby" />
+            <img src="/assets/Images/Coridor.jpg" alt="Kal Hotel lobby" />
           </div>
         </div>
       </section>

@@ -57,7 +57,6 @@ export function LanguageSwitch() {
   const langs: { code: Lang; label: string; short: string }[] = [
     { code: 'en', label: 'English', short: 'EN' },
     { code: 'am', label: 'አማርኛ', short: 'አማ' },
-    { code: 'had', label: 'Hadiyissa', short: 'Had' },
   ];
   const switchTo = lang === 'en' ? 'am' : 'en';
   return (
@@ -95,7 +94,7 @@ export function Navbar({ onBook, chromeVisible }: { onBook: () => void; chromeVi
     <>
       <header className={`nav-wrap ${isHeroHeaderPage ? 'home-chrome' : ''} ${chromeVisible ? 'is-visible' : 'is-hidden'}`}>
         <Link className="brand" to="/">
-          <img src="/logo.png" alt="Lema Hotel Hossana" />
+          <img src="/logo.png" alt="Kal Hotel Hossana" />
           <span>{tr(t.nav.brand, lang)}</span>
         </Link>  
         <nav className={menuOpen ? 'nav-links mobile-visible' : 'nav-links'}> 
@@ -138,7 +137,7 @@ export function Footer({ onBook }: { onBook: () => void }) {
         <div className="footer-map">
         <iframe
           src="https://www.google.com/maps?q=7.544521447496669,37.85091373331766&output=embed&t=k&z=18"
-          title="Lema Hotel location on Google Maps"
+          title="Kal Hotel location on Google Maps"
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"
         />
@@ -147,8 +146,8 @@ export function Footer({ onBook }: { onBook: () => void }) {
 
       <footer>
         <div className="footer-brand">
-          <img src="/image.png" alt="Lema Hotel" />
-          <span>LEMA HOTEL<small>HOSSANA · ETHIOPIA</small></span>
+          <img src="/image.png" alt="Kal Hotel" />
+          <span>ቃል ሆቴል<small>HOSSANA · ETHIOPIA</small></span>
         </div>
         <p>{tr(t.footer.tagline, lang)}</p>
         <div className="footer-social">

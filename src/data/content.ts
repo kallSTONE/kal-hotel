@@ -1,4 +1,4 @@
-export type Lang = 'en' | 'am' | 'had';
+export type Lang = 'en' | 'am';
 
 export function tr(obj: Record<string, string>, lang: Lang) {
   return obj[lang] || obj.en;
@@ -77,7 +77,7 @@ export const rooms = [
     id: 'presidential-suite',
     name: { en: 'Presidential Suite', am: 'የፕሬዝዳንት ሱፕ', had: 'Presidential Suite' },
     desc: {
-      en: 'Our finest suite — a king bedroom, private dining area, and a terrace overlooking the Hossana hills. The ultimate Lema Hotel experience.',
+      en: 'Our finest suite — a king bedroom, private dining area, and a terrace overlooking the Hossana hills. The ultimate Kal Hotel experience.',
       am: 'ታላቁና ምርጡ ቅበላችን — የንጉስ አልጋ፣ የግል መመገቢያ እና የሆሳዕና ኮረብታ እይታ ያለው በረንዳ።',
       had: 'Bishan suite — king bed, private dining, terrace hill view.',
     },
@@ -116,7 +116,7 @@ export const menuItems = [
   { id: 'm2', name: { en: 'Tibs Siga', am: 'ጥብስ ስጋ', had: 'Tibs' }, desc: { en: 'Sizzling cubed beef with rosemary, garlic, and awaze. Served hot on traditional clay.', am: 'ቅመም ያለው የበሬ ሥጋ ከኮሮሪማ እና ነጭ ሽንኩርት ጋር።', had: 'Beef tibs, rosemary, garlic.' }, price: 520, category: 'dinner' as MenuCategory, image: '/assets/Images/menu/sigatibs.webp', tags: ['spicy'] },
   { id: 'm3', name: { en: 'Shiro', am: 'ሽሮ', had: 'Shiro' }, desc: { en: 'Creamy chickpea stew slow-simmered with garlic and berbere. A Hossana favourite.', am: 'ለስልጭኛ የኑግ ወጥ ከነጭ ሽንኩርት ጋር።', had: 'Chickpea stew, garlic, berbere.' }, price: 320, category: 'lunch' as MenuCategory, image: '/assets/Images/menu/beyaynet.webp', tags: ['vegetarian'] },
   { id: 'm4', name: { en: 'Kitfo', am: 'ክትፎ', had: 'Kitfo' }, desc: { en: 'Minced raw beef seasoned with mitmita and niter kibbeh. A delicacy for the adventurous.', am: 'በሚጥሚጣ የተቀመመ የተከተፈ ሥጋ።', had: 'Raw beef, mitmita, kibbeh.' }, price: 680, category: 'dinner' as MenuCategory, image: '/assets/Images/menu/kitfo.webp', tags: ['signature'] },
-  { id: 'm5', name: { en: 'Lema Special', am: 'ፍርፍር', had: 'Lema special' }, desc: { en: 'Shredded injera tossed in spiced berbere sauce with onion and butter. A classic breakfast.', am: 'የተቀቀለ እንጀራ ከበርበሬ ጋር።', had: 'Shredded injera, berbere.' }, price: 220, category: 'breakfast' as MenuCategory, image: '/assets/Images/menu/lemaspecial.webp', tags: ['spicy', 'vegetarian'] },
+  { id: 'm5', name: { en: 'Kal Special', am: 'ቃል ስፔሻል', had: 'kal special' }, desc: { en: 'Shredded injera tossed in spiced berbere sauce with onion and butter. A classic breakfast.', am: 'የተቀቀለ እንጀራ ከበርበሬ ጋር።', had: 'Shredded injera, berbere.' }, price: 220, category: 'breakfast' as MenuCategory, image: '/assets/Images/menu/lemaspecial.webp', tags: ['spicy', 'vegetarian'] },
   { id: 'm6', name: { en: 'Buna (Coffee Ceremony)', am: 'የቡና ሥነ ሥርዓት', had: 'Buna' }, desc: { en: 'Traditional Ethiopian coffee ceremony — freshly roasted, brewed, and served in three rounds.', am: 'የቡና ሥነ ሥርዓት — ባለሦስት ዙር።', had: 'Coffee ceremony, three rounds.' }, price: 150, category: 'drinks' as MenuCategory, image: '/assets/Images/menu/buna.webp', tags: ['signature'] },
   { id: 'm7', name: { en: 'Fresh Fruit Platter', am: 'የፍራፍሬ ምርጫ', had: 'Fruit Platter' }, desc: { en: 'Seasonal tropical fruits — mango, papaya, banana, and pineapple. Light and refreshing.', am: 'የወቅቱ ፍራፍሬዎች — ማንጎ፣ ፓፓያ፣ ሙዝ።', had: 'Tropical fruits, seasonal.' }, price: 280, category: 'breakfast' as MenuCategory, image: '/assets/Images/menu/lemacombo-yefisik.webp', tags: ['vegetarian', 'vegan'] },
   { id: 'm8', name: { en: 'Grilled Tilapia', am: 'የተጠበሰ ጥብር', had: 'Tilapia' }, desc: { en: 'Fresh lake tilapia grilled with lime, garlic, and local herbs. Served with vegetables.', am: 'ከሐይል ያለፈ የተጠበሰ ጥብር ከሎሚ ጋር።', had: 'Grilled tilapia, lime, herbs.' }, price: 580, category: 'dinner' as MenuCategory, image: '/assets/Images/img6.webp', tags: [] },
@@ -226,7 +226,7 @@ export const nearbySites = [
 
 export const t = {
   nav: {
-    brand: { en: 'Lema Hotel Hossana', am: 'ለማ ሆቴል ሆሳዕና', had: 'Lema Hotel Hossana' },
+    brand: { en: 'Kal Hotel Hossana', am: 'ቃል ሆቴል ሆሳዕና', had: 'Kal Hotel Hossana' },
     home: { en: 'Home', am: 'መነሻ', had: 'Wode' },
     rooms: { en: 'Rooms', am: 'ክፍሎች', had: 'Baatte' },
     menu: { en: 'Menu', am: 'ሜኑ', had: 'Mennu' },
@@ -241,7 +241,7 @@ export const t = {
     eyebrow: { en: 'Great Comfort, Lexury and hospitality', am: 'የላቀ ምቾት፣ ጥራትና ምርጥ መስተንግዶ', had: 'Xiqqa xiiya gorsu' },
     title1: { en: 'Stay awhile.', am: ' ', had: 'Xiqqa baaru.' },
     title2: { en: 'Feel at home.', am: 'ከቤትዎ ውጭ ሁለተኛ ቤትዎ።', had: 'Lampe geeshsha.' },
-    welcome: { en: 'Welcome to Lema Hotel.', am: 'እንኳን ወደ ለማ ሆቴል በደህና መጡ።', had: 'Lemma gidaa welcome.' },
+    welcome: { en: 'Welcome to Kal Hotel.', am: 'እንኳን ወደ ቃል ሆቴል በደህና መጡ።', had: 'Lemma gidaa welcome.' },
     copy: { en: 'A quiet, considered hotel in the heart of Hossana. Come for the view, stay for the warmth.', am: 'በሆሳዕና እምብርት ጥራት ያለው ሆቴል።', had: 'Hossana giddo quiet hotel.' },
     cta1: { en: 'Find your room', am: 'አልጋዎን ያግኙ', had: 'Baatta kaawi' },
     cta2: { en: 'Watch our story', am: 'ታሪካችንን ይመልከቱ', had: 'Story aayi' },
@@ -264,7 +264,7 @@ export const t = {
     successTitle1: { en: 'We\'ll be in touch', am: 'እናንገዳለን', had: 'Qanino' },
     successTitle2: { en: 'shortly.', am: 'በቶሎ።', had: 'dume.' }, 
     successMsg: { en: 'Your stay request has been saved. Our team will confirm availability with you soon.', am: 'ጥያቄዎ ተቀምጧል። ቡድናችን ቶሎ ይመለሳል።', had: 'Request qaldi. Team toltu qaldanno.' },
-    back: { en: 'Back to Lema', am: 'ወደ ለማ ይመለሱ', had: 'Lemma gaa' },
+    back: { en: 'Back to Kal', am: 'ወደ ቃል ይመለሱ', had: 'Lemma gaa' },
   },
   sections: {
     stayEyebrow: { en: 'Stay with us', am: 'ከእኛ ጋር ይቆዩ', had: 'Baaru' },
@@ -277,14 +277,14 @@ export const t = {
     diningEyebrow: { en: 'At the table', am: 'በጠረጠሩ', had: 'Taable giddo' },
     diningTitle1: { en: 'Good food,', am: 'ጥሩ ምግብ፣', had: 'Woma shaguma,' },
     diningTitle2: { en: 'good company.', am: 'ጥሩ ጓደኞች።', had: 'woma soobu.' },
-    galleryEyebrow: { en: 'A glimpse of Lema', am: 'የለማ ጥንቃቄ', had: 'Lema aayi' },
+    galleryEyebrow: { en: 'A glimpse of Kal', am: 'የቃል ሆቴል ጥቅቅር', had: 'Lema aayi' },
     galleryTitle1: { en: 'Come as you are.', am: 'እንዳሉ ይምጡ።', had: 'Ato ati nee.' },
     galleryTitle2: { en: 'Leave a little lighter.', am: 'ትንሽ ቀላል ይውጡ።', had: 'Xiqqa fayle ba\'a.' },
   },
   footer: {
     tagline: { en: 'Thoughtful stays in the heart of Hossana.', am: 'በሆሳዕና ልብ ውስጥ ጥንቃቄ ያለው ቆይታ።', had: 'Hossana giddo thoughtful stay.' },
     location: { en: 'Hossana, Ethiopia', am: 'ሆሳዕና፣ ኢትዮጵያ', had: 'Hossana, Ethiopia' },
-    rights: { en: '© 2026 Lema Hotel', am: '© 2026 ለማ ሆቴል', had: '© 2026 Lemma Hotel' },
+    rights: { en: '© 2026 Kal Hotel', am: '© 2026 ቃል ሆቴል', had: '© 2026 Kal Hotel' },
   },
   rooms: {
     title: { en: 'Our Rooms', am: 'ክፍሎቻችን', had: 'Baatte' },
@@ -320,7 +320,7 @@ export const t = {
   },
   gallery: {
     title: { en: 'Gallery', am: 'የፎቶግራፍ ማህደር', had: 'Galleri' },
-    subtitle: { en: 'Moments from Lema — the rooms, the tables, the quiet corners.', am: 'ከለማ አፅታዎች — ክፍሎች፣ ጠረጠሮች፣ ጥብቅ ጥግ።', had: 'Lemma moments — rooms, tables, corners.' },
+    subtitle: { en: 'Moments from Kal — the rooms, the tables, the quiet corners.', am: 'ከቃል ሆቴል ቅጽበታዊ ጊዜዎች — ክፍሎች፣ ጠረጠሮች፣ ጸጥታ ያላቸው ጥግ።', had: 'Lemma moments — rooms, tables, corners.' },
     all: { en: 'All', am: 'ሁሉም', had: 'Hoo' },
     rooms: { en: 'Rooms', am: 'ክፍሎች', had: 'Baatte' },
     dining: { en: 'Dining', am: 'ምግብ', had: 'Shaguma' },
@@ -329,17 +329,17 @@ export const t = {
   about: {
     title: { en: 'Our Story', am: 'ታሪካችን', had: 'Story' },
     subtitle: { en: 'A hotel built on warmth, rooted in Hossana.', am: 'በሞቅ የተገነባ ሆቴል፣ በሆሳዕና የተተከለ።', had: 'Hotel built on warmth, Hossana.' },
-    historyTitle: { en: 'The Lema Hotel story', am: 'የለማ ሆቴል ታሪክ', had: 'Lemma story' },
-    historyP1: { en: 'Lema Hotel opened its doors in 2002 E.C, the dream of a family who wanted to share the warmth of Hossana with the world. What began as a small guesthouse has grown into a beloved hotel, known for its quiet comfort and genuine hospitality.', am: 'ሌም ሆቴል በ2002 ተከፈተ፣ የቤተሰብ ህልም ነበር። ከትንሽ መነሻ ወደ ታዋቂ ሆቴል ደረሰ።', had: 'Lemma 2002 galatino, family dream.' },
-    historyP2: { en: 'The name "Lema" comes from the Name of Former Owner of the Hotel and the Founder of this Legacy and the Father of the current owners — the feeling we want every guest to carry home.', am: 'የለማ ሆቴል ስም ከ አቶ ለማ ኑኔ ከመስራች እና ባለቤት ስም የመጣ ነው።', had: 'Lemma means peace in Hadiyissa.' },
+    historyTitle: { en: 'The Kal Hotel story', am: 'የቃል ሆቴል ታሪክ', had: 'Lemma story' },
+    historyP1: { en: 'Kal Hotel opened its doors in 2002 E.C, the dream of a family who wanted to share the warmth of Hossana with the world. What began as a small guesthouse has grown into a beloved hotel, known for its quiet comfort and genuine hospitality.', am: 'ቃል ሆቴል በ2002 ዓ.ም ተከፈተ፣ የሆሳዕናን ሞቅ ለአለም ለማቀርብ የሚፈልግ የቤተሰብ ህልም ነበር። ከትንሽ መስተንግዶ የጀመረው በተራራ እና በእውነተኛ ምርጥ መጠባበቅ የሚታወቅ ሆቴል ሆኗል።', had: 'Lemma 2002 galatino, family dream.' },
+    historyP2: { en: 'The name "Kal" reflects a welcoming legacy built on warmth and the feeling we want every guest to carry home.', am: 'የቃል ሆቴል ስም በሞቅ እና በተለየ እንኳን ድብልቅ የተገነባ የሰው ልብ እንደሚያምር የመጠባበቅ ትርጉም አለው።', had: 'Kal means welcome and warmth.' },
     valuesTitle: { en: 'What we believe', am: 'የምናምንበት', had: 'Neegi' },
     value1: { en: 'Genuine warmth', am: 'እውነተኛ ሞቅ', had: 'Genuine warmth' },
     value1Desc: { en: 'Every guest is welcomed as family, not as a transaction.', am: 'እያንዳንዱ እንግዳ እንደ ቤተሰብ ይቀበላል።', had: 'Every guest family.' },
     value2: { en: 'Local roots', am: 'የአካባቢ ሥር', had: 'Local roots' },
-    value2Desc: { en: 'We source from Hossana\'s farmers and artisans, and celebrate Hadiyissa culture.', am: 'በሆሳዕና አርሶ አደሮች እና የእጅ ባለሙያዎች የተሰሩ ምግቦችን እንበላለን።', had: 'Source from Hossana.' },
+    value2Desc: { en: 'We source from Hossana\'s farmers and artisans, and celebrate local culture.', am: 'በሆሳዕና አርሶ አደሮች እና የእጅ ባለሙያዎች የሚቀርቡ ምርቶችን እንደርሳለን እና የአካባቢውን ባህል እናከብራለን።', had: 'Source from Hossana.' },
     value3: { en: 'Quiet comfort', am: 'ጸጥተኛ ምቾት', had: 'Quiet comfort' },
     value3Desc: { en: 'Our spaces are designed for rest — no noise, no rush, just ease.', am: 'ለመውለድ የተዘጋጁ ቦታዎች — ያለ ድምፅ፣ ያለ ትንኮስ።', had: 'Spaces for rest.' },
-    teamTitle: { en: 'The people of Lema', am: 'የሌም ሰዎች', had: 'Lemma people' },
+    teamTitle: { en: 'The people of Kal', am: 'የቃል ሆቴል ሰዎች', had: 'Lemma people' },
     teamSubtitle: { en: 'Meet the team that makes your stay feel like home.', am: 'ቆይታዎን እንደ ቤት የሚያደርጉትን አስተናጋጅ ይተዋወቁ።', had: 'Meet the team.' },
   }, 
   nearby: {

@@ -94,7 +94,7 @@ const guestReviews = [
   },
   {
     name: 'Bisrat Abera',
-    text: "I had fet'ira for breakfast. It was superb. I have known the Lema family for two decades. Very humble guys. Keep up the good work. I can't wait to see the new rooms.",
+    text: "I had fet'ira for breakfast. It was superb. I have known the Kal family for two decades. Very humble guys. Keep up the good work. I can't wait to see the new rooms.",
     experience: 'Breakfast, hospitality, and long-standing trust.',
   },
   {
@@ -114,7 +114,7 @@ const guestReviews = [
   },
   {
     name: 'Kurabachew Abiyu',
-    text: 'Lemma Hotel is the best place for those who want to have a lovely time.',
+    text: 'Kal Hotel is the best place for those who want to have a lovely time.',
     experience: 'Overall stay and atmosphere.',
   },
   {
@@ -335,7 +335,7 @@ export default function Home({ onBook }: { onBook: () => void }) {
               <p className="eyebrow">Guest reviews</p>
               <h2 id="guest-reviews-title">What Our Guests Say</h2>
               <p className="guest-reviews-intro">
-                Genuine experiences, warm hospitality, and memorable stays at Lema International Hotel.
+                Genuine experiences, warm hospitality, and memorable stays at Kal International Hotel.
               </p>
             </div>
             <div className="google-rating">
@@ -514,11 +514,11 @@ export default function Home({ onBook }: { onBook: () => void }) {
               <X size={20} />
             </button>
             <p className="eyebrow">Featured video</p>
-            <h2>Experience Lem Hotel</h2>
+            <h2>Experience Kal Hotel</h2>
             <div className="video-modal-frame">
               <iframe
                 src="https://www.youtube.com/embed/y--2fNZ0sV8?autoplay=1&rel=0&modestbranding=1"
-                title="Lem Hotel video"
+                title="Kal Hotel video"
                 allow="autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;"
                 allowFullScreen
               />

@@ -94,7 +94,7 @@ export default function RoomDetail({ onBook }: { onBook: () => void }) {
 
   useEffect(() => {
     if (!room) return;
-    const title = `${tr(room.name, lang)} · Lema Hotel`;
+    const title = `${tr(room.name, lang)} · Kal Hotel`;
     const description = tr(room.desc, lang);
     const imageUrl = new URL(room.image, window.location.origin).href;
 
@@ -185,7 +185,7 @@ export default function RoomDetail({ onBook }: { onBook: () => void }) {
 
   const roomName = tr(room.name, lang);
   const roomDesc = tr(room.desc, lang);
-  const shareText = `${roomName} · ${room.bed} · ${tr(room.view, lang)} · ETB ${room.price.toLocaleString()}/night — Lema Hotel Hossana`;
+  const shareText = `${roomName} · ${room.bed} · ${tr(room.view, lang)} · ETB ${room.price.toLocaleString()}/night — Kal Hotel Hossana`;
   const shareRichPayload = `${shareText}\n${shareUrl}\n${roomImageUrl}`;
   const { id: youtubeId, isPortraitSource } = parseYouTubeVideo(room.videoUrl);
   const storyEmbedUrl = buildStoryEmbedUrl(youtubeId);
@@ -220,7 +220,7 @@ export default function RoomDetail({ onBook }: { onBook: () => void }) {
       const ext = blob.type.includes('png') ? 'png' : blob.type.includes('jpeg') ? 'jpg' : 'webp';
       const imageFile = new File([blob], `${room.id}.${ext}`, { type: blob.type || 'image/webp' });
       const shareData: ShareData = {
-        title: `${roomName} · Lema Hotel`,
+        title: `${roomName} · Kal Hotel`,
         text: shareText,
         url: shareUrl,
         files: [imageFile],
@@ -395,7 +395,7 @@ export default function RoomDetail({ onBook }: { onBook: () => void }) {
                   <img src="/logo.png" alt="" className="room-story-avatar" />
                   <div className="room-story-meta">
                     <strong>{roomName}</strong>
-                    <small>Lema Hotel · Hossana</small>
+                    <small>Kal Hotel · Hossana</small>
                   </div>
                   <span className="room-story-pill">Story</span>
                 </div>
