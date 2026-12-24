@@ -148,81 +148,208 @@ export const staff = [
   { name: 'Mule Lema', role: { en: 'Co-Owner', am: 'ባለቤት', had: 'Manager' }, image: '/assets/Images/LemHotelCertificates.webp', bio: { en: ' knows Hossana\'s every corner and loves sharing hidden gems with guests.', am: ' የሆሳዕናን ሁሉንም ጥልቅ ይወቃል።', had: 'Knows Hossana well.' } },
   { name: 'Cheru Lema', role: { en: 'Co-Owner', am: 'ባለቤት', had: 'Manager' }, image: '/assets/Images/people/dewgulema.webp', bio: { en: ' leads our housekeeping team with a quiet, meticulous care.', am: ' የቤት ጥበቃ ቡድንን ትመራለች።', had: 'Leads housekeeping team.' } },
 ];
-   
+  
+
+const commonsWebp = (filename) =>
+  `https://images.weserv.nl/?url=${encodeURIComponent(
+    `commons.wikimedia.org/wiki/Special:FilePath/${filename}`
+  )}&w=1200&h=800&fit=cover&output=webp`;
+
 export const nearbySites = [
   {
-    name: { en: 'Ajora Waterfall', am: 'አጆራ ፏፏቴ', had: 'Ajora Fisha' },
-    desc: { en: 'A stunning  twin waterfall nestled in the Hossana countryside. A short drive from the hotel, best visited in the morning light.', am: 'በሆሳዕና አካባቢ ያለ ትልቅ መንትያ የውሃ ፏፏቴ።', had: 'Twin waterfall near Hossana.' },
-    distance: '18 km', 
-    image: '/assets/Images/attractions/ajora.webp',
+    name: {
+      en: 'African Union Headquarters',
+      am: 'የአፍሪካ ህብረት ዋና መስሪያ ቤት',
+      had: 'African Union Headquarters',
+    },
+    desc: {
+      en: 'The headquarters of the African Union and one of Addis Ababa’s most recognizable international landmarks. A symbol of African unity, diplomacy, cooperation, and international relations.',
+      am: 'የአፍሪካ ህብረት ዋና መስሪያ ቤት፣ የአፍሪካ አንድነት፣ ዲፕሎማሲ እና ትብብር ምልክት።',
+      had: 'A major landmark representing African unity and international diplomacy.',
+    },
+    distance: 'Approx. 5 km',
+    image: commonsWebp('African Union Headquarters Addis Ababa.jpg'),
     Images: [
-      '/assets/Images/attractions/ajora.webp',
-      '/assets/Images/attractions/ajorawaterfall1.webp',
-      '/assets/Images/attractions/ajorawaterfall2.webp',
-      '/assets/Images/attractions/ajora4.webp',
-      '/assets/Images/attractions/ajora6.webp',
-      '/assets/Images/attractions/ajoras.webp',
-    ],
-  }, 
-  {
-    name: { en: 'Tiya Stones', am: 'ጥያ ትክል ድንጋዮች', had: 'Tiya Stones' },
-    desc: { en: 'A UNESCO World Heritage Site — ancient stelae carved with mysterious symbols, dating back to the 10th century.', am: 'የዩኔስኮ የዓለም ቅርስ — ጥንታዊ ድንጋዮች።', had: 'UNESCO site, ancient stelae.' },
-    distance: '85 km',
-    image: '/assets/Images/attractions/tiya.jpg',
-    Images: [
-      '/assets/Images/attractions/tiya.jpg',
-      '/assets/Images/attractions/tiya1.jpg',
-      '/assets/Images/attractions/tiya2.jpg',
-      '/assets/Images/attractions/tiya3.jpg',
-      '/assets/Images/attractions/tiya4.jpg',
+      commonsWebp('African Union Headquarters Addis Ababa.jpg'),
     ],
   },
+
   {
-    name: { en: 'Shenkola Mountain', am: 'ሸንቆላ ተራራ', had: 'Shenkola Tulla' },
-    desc: { en: 'A scenic mountain landscape outside Hossana, known for sunrise views and fresh highland air.', am: 'ከሆሳዕና በቅርብ ርቀት የሚገኝ ውብ ተራራ እና የንጋት እይታ።', had: 'Mountain view area with cool highland air.' },
-    distance: '27 km',
-    image: '/assets/Images/attractions/shenkolaM.webp',
+    name: {
+      en: 'National Museum of Ethiopia',
+      am: 'የኢትዮጵያ ብሔራዊ ሙዚየም',
+      had: 'National Museum of Ethiopia',
+    },
+    desc: {
+      en: 'Discover Ethiopia’s remarkable history, archaeological discoveries, ancient artifacts, traditional art, and cultural heritage. The museum is internationally known for housing the famous Lucy fossil.',
+      am: 'የኢትዮጵያን ጥንታዊ ታሪክ፣ ቅርሶች፣ ጥበብ እና ባህል የሚያሳይ ሙዚየም። የታዋቂዋ ሉሲ ቅሪተ አካል መገኛ።',
+      had: 'A museum showcasing Ethiopian history, culture, archaeology, and Lucy.',
+    },
+    distance: 'Approx. 7 km',
+    image: commonsWebp('Ethiopian National Museum in Addis Ababa.jpg'),
     Images: [
-      '/assets/Images/attractions/shenkola1.webp',
-      '/assets/Images/attractions/shenkola.webp',
-      '/assets/Images/attractions/shenkolaM.webp',
-      '/assets/Images/attractions/shenqola.jpg',
-            ], 
-  },
-  
-  {
-    name: { en: 'Ambericho Mountain', am: 'አምበሪቾ ተራራ', had: 'Ambericho Tulla' },
-    desc: { en: 'One of the region\'s iconic mountain destinations, ideal for panoramic viewpoints and weekend drives.', am: 'የአካባቢው ታዋቂ ተራራ ቦታ፣ ለረጅም እይታ ተስማሚ።', had: 'Iconic mountain with wide panoramic views.' },
-    distance: '34 km',
-    image: '/assets/Images/attractions/ambericho.jpg',
-    Images: [
-      '/assets/Images/attractions/ambericho.jpg',
-      '/assets/Images/attractions/ambericho1.webp',
-      '/assets/Images/attractions/ambericho3.jpg', 
+      commonsWebp('Ethiopian National Museum in Addis Ababa.jpg'),
+      commonsWebp('National museum of Ethiopia.jpg'),
     ],
-  }, 
-  {
-    name: { en: 'Bezabih Petros Site', am: 'በዛብህ ጴጥሮስ የክብር ሀውልት', had: 'Bezabih Petros' },
-    desc: { en: 'A notable local landmark connected to the area\'s culture and history, often visited during local tours.', am: 'ከአካባቢው ባህል እና ታሪክ ጋር በተያያዘ የታወቀ ቦታ።', had: 'Known local landmark tied to culture and history.' },
-    distance: '16 km',
-    image: '/assets/Images/attractions/bezabihpetros.jpg',
-    Images: ['/assets/Images/attractions/bezabihpetros.jpg'],
-  }, 
-  {
-    name: { en: 'Hossana Market', am: 'የሆሳዕና ቅዳሜ ገበያ', had: 'Hossana Market' },
-    desc: { en: 'The vibrant heart of Hossana — spices, textiles, and fresh produce. Open daily, busiest on Saturdays.', am: 'የሆሳዕና ህይወት ማዕከል — ቅመሞች እና ጨርቆች።', had: 'Spices, textiles, fresh produce.' },
-    distance: '2 km',
-    image: '/assets/Images/LemHotelVenue.jpg',
-    Images: ['/assets/Images/LemHotelVenue.jpg'],
   },
+
   {
-    name: { en: 'Gurage Highlands', am: 'ጉራጌ ከፍታ', had: 'Gurage Highlands' },
-    desc: { en: 'Rolling green hills and traditional villages. Perfect for a day hike with breathtaking views of the rift valley.', am: 'አረንጓዴ ተራሮች እና የባህል መንደሮች።', had: 'Green hills, traditional villages.' },
-    distance: '45 km',
-    image: '/assets/Images/BuildingView.jpg',
-    Images: ['/assets/Images/BuildingView.webp'],
+    name: {
+      en: 'Unity Park',
+      am: 'አንድነት ፓርክ',
+      had: 'Unity Park',
+    },
+    desc: {
+      en: 'A beautiful cultural and recreational destination featuring historic palace grounds, landscaped gardens, cultural exhibitions, museums, and wildlife displays. An excellent destination for families and international visitors.',
+      am: 'ታሪካዊ የቤተ መንግሥት ቦታዎችን፣ ውብ አትክልት ስፍራዎችን፣ ሙዚየሞችን እና የባህል ማሳያዎችን የያዘ የመዝናኛ ስፍራ።',
+      had: 'A cultural park with gardens, historical exhibits, and wildlife displays.',
+    },
+    distance: 'Approx. 4 km',
+    image: commonsWebp('Unity park.jpg'),
+    Images: [
+      commonsWebp('Unity park.jpg'),
+      commonsWebp('Unity Park Addis Ababa Ethiopia 1.jpg'),
+      commonsWebp('Unity Park Addis Ababa Ethiopia 2.jpg'),
+      commonsWebp('Unity Park Addis Ababa Ethiopia 3.jpg'),
+    ],
+  },
+
+  {
+    name: {
+      en: 'Friendship Park',
+      am: 'የወዳጅነት ፓርክ',
+      had: 'Friendship Park',
+    },
+    desc: {
+      en: 'A modern urban recreational park with landscaped gardens, walking paths, fountains, green spaces, and relaxing outdoor areas. Perfect for families, couples, and visitors looking to unwind.',
+      am: 'ውብ የአትክልት ስፍራዎች፣ የእግር ጉዞ መንገዶች፣ ፏፏቴዎች እና የመዝናኛ ቦታዎች ያሉት ዘመናዊ ፓርክ።',
+      had: 'A modern park with gardens, fountains, and relaxing outdoor spaces.',
+    },
+    distance: 'Approx. 4 km',
+    image: commonsWebp('AddisView.jpg'),
+    Images: [
+      commonsWebp('AddisView.jpg'),
+      commonsWebp('AddisView (cropped).jpg'),
+      commonsWebp('Puesto de café etiope en el Parque de la Amistad 02.jpg'),
+    ],
+  },
+
+  {
+    name: {
+      en: 'Ethnological Museum',
+      am: 'የብሔረሰቦች ሙዚየም',
+      had: 'Ethnological Museum',
+    },
+    desc: {
+      en: 'Explore Ethiopia’s extraordinary cultural diversity through traditional clothing, musical instruments, historical collections, religious heritage, and exhibitions representing the country’s many communities.',
+      am: 'የኢትዮጵያን የብሔረሰቦች ባህል፣ ወግ፣ ባህላዊ አልባሳት፣ የሙዚቃ መሳሪያዎች እና ታሪካዊ ቅርሶች የሚያሳይ ሙዚየም።',
+      had: 'A museum celebrating Ethiopia’s diverse cultures and traditions.',
+    },
+    distance: 'Approx. 7 km',
+    image: commonsWebp('Ethnological Museum of Ethiopia in Addis Ababa.jpg'),
+    Images: [
+      commonsWebp('Ethnological Museum of Ethiopia in Addis Ababa.jpg'),
+      commonsWebp('Ethnographic Museum, Addis Ababa.jpg'),
+      commonsWebp('Addis abeba, museo etnografico, nel palazzo di haile selassie 02.jpg'),
+    ],
+  },
+
+  {
+    name: {
+      en: 'Entoto Natural Park',
+      am: 'እንጦጦ የተፈጥሮ ፓርክ',
+      had: 'Entoto Natural Park',
+    },
+    desc: {
+      en: 'Escape into nature with beautiful mountain scenery, fresh highland air, walking trails, panoramic city views, and outdoor recreational activities. A wonderful destination for nature lovers and outdoor enthusiasts.',
+      am: 'ውብ የተራራ እይታዎች፣ ንጹህ የተራራ አየር፣ የእግር ጉዞ መንገዶች እና የከተማ እይታዎች የሚገኙበት የተፈጥሮ መዝናኛ ስፍራ።',
+      had: 'A scenic natural park with mountain views and outdoor activities.',
+    },
+    distance: 'Approx. 12 km',
+    image: commonsWebp('Entoto Park Addis Ababa.jpg'),
+    Images: [
+      commonsWebp('Entoto Park Addis Ababa.jpg'),
+      commonsWebp('Entoto Park, September 2022.jpg'),
+    ],
+  },
+
+  {
+    name: {
+      en: 'Holy Trinity Cathedral',
+      am: 'ቅድስት ሥላሴ ካቴድራል',
+      had: 'Holy Trinity Cathedral',
+    },
+    desc: {
+      en: 'One of Ethiopia’s most important religious and historical landmarks, admired for its impressive architecture, beautiful religious artwork, historic monuments, and connections to the country’s imperial history.',
+      am: 'በሥነ ሕንፃው፣ በሃይማኖታዊ ሥዕሎቹ እና በኢትዮጵያ ታሪክ ያለው ትልቅ ሚና የሚታወቅ ታሪካዊ ካቴድራል።',
+      had: 'An important religious and historical landmark with beautiful architecture.',
+    },
+    distance: 'Approx. 6 km',
+    image: commonsWebp('Holy Trinity Cathedral Addis Abeba.jpg'),
+    Images: [
+      commonsWebp('Holy Trinity Cathedral Addis Abeba.jpg'),
+      commonsWebp('Holy Trinity Cathedral (11309124214).jpg'),
+      commonsWebp('Addis abeba, chiesa della trinità, esterno 01.jpg'),
+    ],
+  },
+
+  {
+    name: {
+      en: 'Merkato',
+      am: 'መርካቶ',
+      had: 'Merkato',
+    },
+    desc: {
+      en: 'Experience one of Africa’s largest traditional open-air markets. Explore vibrant shopping streets filled with spices, textiles, coffee, traditional crafts, souvenirs, and everyday Ethiopian products.',
+      am: 'ከአፍሪካ ትልልቅ ክፍት ገበያዎች አንዱ። ባህላዊ የእጅ ሥራዎች፣ ቅመሞች፣ ጨርቆች፣ ቡና እና የተለያዩ ምርቶች የሚገኙበት ደማቅ የገበያ ስፍራ።',
+      had: 'A lively traditional market for shopping, crafts, spices, and souvenirs.',
+    },
+    distance: 'Approx. 7 km',
+    image: commonsWebp('Merkato streets.jpg'),
+    Images: [
+      commonsWebp('Merkato streets.jpg'),
+      commonsWebp('Ethiopian market.jpg'),
+      commonsWebp('MercatoAddisAbeba08.jpg'),
+    ],
+  },
+
+  {
+    name: {
+      en: 'Menelik II Monument',
+      am: 'የአፄ ምኒልክ ሁለተኛ ሐውልት',
+      had: 'Menelik II Monument',
+    },
+    desc: {
+      en: 'A significant historical monument honoring Emperor Menelik II, associated with Ethiopia’s victory at the Battle of Adwa and the country’s enduring history of independence.',
+      am: 'የኢትዮጵያን የዓድዋ ድል እና የነፃነት ታሪክ የሚዘክር የአፄ ምኒልክ ሁለተኛ መታሰቢያ ሐውልት።',
+      had: 'A historical monument honoring Emperor Menelik II and Ethiopian independence.',
+    },
+    distance: 'Approx. 6 km',
+    image: commonsWebp('Ethiopianphoto.jpg'),
+    Images: [
+      commonsWebp('Ethiopianphoto.jpg'),
+    ],
+  },
+
+  {
+    name: {
+      en: 'Bole Shopping and Entertainment District',
+      am: 'የቦሌ የግብይት እና የመዝናኛ አካባቢ',
+      had: 'Bole Shopping District',
+    },
+    desc: {
+      en: 'Discover one of Addis Ababa’s busiest modern commercial districts, featuring shopping centers, restaurants, cafes, entertainment venues, international brands, and vibrant city nightlife.',
+      am: 'ዘመናዊ የግብይት ማዕከላት፣ ሬስቶራንቶች፣ ካፌዎች፣ የመዝናኛ ቦታዎች እና ደማቅ የሌሊት ህይወት ያለው የቦሌ የንግድ አካባቢ።',
+      had: 'A modern commercial district with shopping, dining, and entertainment.',
+    },
+    distance: 'Approx. 5 km',
+    image: commonsWebp('Addis Ababa by night activity.jpg'),
+    Images: [
+      commonsWebp('Addis Ababa by night activity.jpg'),
+    ],
   },
 ];
+
 
 export const t = {
   nav: {
