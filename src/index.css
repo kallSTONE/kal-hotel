@@ -188,11 +188,8 @@ img {
   height: 42px;
   width: 42px;
   object-fit: contain;
-  border-radius: 4px;
-  background: var(--navy);
+  background: transparent;
 
-  box-shadow:
-    0 8px 24px rgba(107, 78, 11, 0.12);
 
   padding: 2px;
 }
