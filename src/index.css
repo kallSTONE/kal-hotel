@@ -188,6 +188,7 @@ img {
   height: 42px;
   width: 42px;
   object-fit: contain;
+  border: 0;
   background: transparent;
 
 
@@ -6412,7 +6413,7 @@ body:not(.lem-home-redesign) .nav-wrap.home-chrome.is-hidden .brand img {
   width: 58px;
   height: 58px;
   padding: 2px;
-  border: 1px solid var(--gold-light);
+  border: 0;
   background: transparent;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.24);
 }
