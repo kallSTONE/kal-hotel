@@ -41,10 +41,10 @@ export const rooms = [
   },
   {
     id: 'classic-twin',
-    name: { en: 'Classic Twin', am: 'ክላሲክ መንታ', had: 'Classic Twin' },
+    name: { en: 'Classic Twin', am: 'ክላሲክ መኝታ', had: 'Classic Twin' },
     desc: {
       en: 'Two comfortable twin beds in a bright, airy room. Ideal for friends or family travelling together.',
-      am: 'ሁለት ምርጥ መንታ አልጋዎች በአንድ ክፍል ውስጥ።',
+      am: 'ሁለት ምርጥ መኝታ አልጋዎች በአንድ ክፍል ውስጥ።',
       had: 'Lame twin bed qoodi, bright room giddo.',
     },
     price: 2850,
