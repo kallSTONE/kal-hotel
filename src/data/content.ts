@@ -77,7 +77,7 @@ export const rooms = [
     id: 'presidential-suite',
     name: { en: 'Presidential Suite', am: 'የፕሬዝዳንት ሱፕ', had: 'Presidential Suite' },
     desc: {
-      en: 'Our finest suite — a king bedroom, private dining area, and a terrace overlooking the Hossana hills. The ultimate Kal Hotel experience.',
+      en: 'Our finest suite — a king bedroom, private dining area, and a terrace overlooking the World hills. The ultimate Kal Hotel experience.',
       am: 'ታላቁና ምርጡ ቅበላችን — የንጉስ አልጋ፣ የግል መመገቢያ እና የሆሳዕና ኮረብታ እይታ ያለው በረንዳ።',
       had: 'Bishan suite — king bed, private dining, terrace hill view.',
     },
@@ -114,7 +114,7 @@ export type MenuCategory = 'breakfast' | 'lunch' | 'dinner' | 'drinks' | 'desser
 export const menuItems = [
   { id: 'm1', name: { en: 'Doro Wat', am: 'ዶሮ ወጥ', had: 'Doro Wat' }, desc: { en: 'Ethiopia\'s national dish — slow-cooked chicken in berbere sauce, served with injera.', am: 'የኢትዮጵያ ባህላዊ ምግብ — በበርበሬ መረቅ የተቀቀለ ዶሮ።', had: 'Doro wat — berbere sauce giddo chicken.' }, price: 480, category: 'lunch' as MenuCategory, image: '/assets/Images/menu/dorowat.webp', tags: ['spicy', 'signature'] },
   { id: 'm2', name: { en: 'Tibs Siga', am: 'ጥብስ ስጋ', had: 'Tibs' }, desc: { en: 'Sizzling cubed beef with rosemary, garlic, and awaze. Served hot on traditional clay.', am: 'ቅመም ያለው የበሬ ሥጋ ከኮሮሪማ እና ነጭ ሽንኩርት ጋር።', had: 'Beef tibs, rosemary, garlic.' }, price: 520, category: 'dinner' as MenuCategory, image: '/assets/Images/menu/sigatibs.webp', tags: ['spicy'] },
-  { id: 'm3', name: { en: 'Shiro', am: 'ሽሮ', had: 'Shiro' }, desc: { en: 'Creamy chickpea stew slow-simmered with garlic and berbere. A Hossana favourite.', am: 'ለስልጭኛ የኑግ ወጥ ከነጭ ሽንኩርት ጋር።', had: 'Chickpea stew, garlic, berbere.' }, price: 320, category: 'lunch' as MenuCategory, image: '/assets/Images/menu/beyaynet.webp', tags: ['vegetarian'] },
+  { id: 'm3', name: { en: 'Shiro', am: 'ሽሮ', had: 'Shiro' }, desc: { en: 'Creamy chickpea stew slow-simmered with garlic and berbere. A World favourite.', am: 'ለስልጭኛ የኑግ ወጥ ከነጭ ሽንኩርት ጋር።', had: 'Chickpea stew, garlic, berbere.' }, price: 320, category: 'lunch' as MenuCategory, image: '/assets/Images/menu/beyaynet.webp', tags: ['vegetarian'] },
   { id: 'm4', name: { en: 'Kitfo', am: 'ክትፎ', had: 'Kitfo' }, desc: { en: 'Minced raw beef seasoned with mitmita and niter kibbeh. A delicacy for the adventurous.', am: 'በሚጥሚጣ የተቀመመ የተከተፈ ሥጋ።', had: 'Raw beef, mitmita, kibbeh.' }, price: 680, category: 'dinner' as MenuCategory, image: '/assets/Images/menu/kitfo.webp', tags: ['signature'] },
   { id: 'm5', name: { en: 'Kal Special', am: 'ቃል ስፔሻል', had: 'kal special' }, desc: { en: 'Shredded injera tossed in spiced berbere sauce with onion and butter. A classic breakfast.', am: 'የተቀቀለ እንጀራ ከበርበሬ ጋር።', had: 'Shredded injera, berbere.' }, price: 220, category: 'breakfast' as MenuCategory, image: '/assets/Images/menu/lemaspecial.webp', tags: ['spicy', 'vegetarian'] },
   { id: 'm6', name: { en: 'Buna (Coffee Ceremony)', am: 'የቡና ሥነ ሥርዓት', had: 'Buna' }, desc: { en: 'Traditional Ethiopian coffee ceremony — freshly roasted, brewed, and served in three rounds.', am: 'የቡና ሥነ ሥርዓት — ባለሦስት ዙር።', had: 'Coffee ceremony, three rounds.' }, price: 150, category: 'drinks' as MenuCategory, image: '/assets/Images/menu/buna.webp', tags: ['signature'] },
@@ -144,8 +144,8 @@ export const galleryImages = [
 
 export const staff = [
   { name: 'Desalegn Mekonnen', role: { en: 'Co-Owner', am: 'ባለቤት', had: 'Manager' }, image: '/assets/Images/people/dlea.webp', bio: { en: 'Twenty years in Ethiopian hospitality. Degu believes every guest is family.', am: 'ለሀያ ዓመታት በኢትዮጵያ', had: '20 years hospitality.' } },
-  { name: 'Ashenafi Hunegnaw', role: { en: 'Co-Owner', am: 'ባለቤት', had: 'Manager' }, image: '/assets/Images/people/Influencer.webp', bio: { en: ' brings Hossana\'s flavours to every plate. Trained in Addis Ababa and Florence.', am: 'የሆሳዕናን ጣዕሞች ወደ ማዕድነት', had: 'Hossana flavours, trained Addis & Florence.' } },
-  { name: 'Asegid Melaku', role: { en: 'Co-Owner', am: 'ባለቤት', had: 'Manager' }, image: '/assets/Images/LemHotelCertficates.webp', bio: { en: ' knows Hossana\'s every corner and loves sharing hidden gems with guests.', am: ' የሆሳዕናን ሁሉንም ጥልቅ ይወቃል።', had: 'Knows Hossana well.' } },
+  { name: 'Ashenafi Hunegnaw', role: { en: 'Co-Owner', am: 'ባለቤት', had: 'Manager' }, image: '/assets/Images/people/Influencer.webp', bio: { en: ' brings World\'s flavours to every plate. Trained in Addis Ababa and Florence.', am: 'የሆሳዕናን ጣዕሞች ወደ ማዕድነት', had: 'World flavours, trained Addis & Florence.' } },
+  { name: 'Asegid Melaku', role: { en: 'Co-Owner', am: 'ባለቤት', had: 'Manager' }, image: '/assets/Images/LemHotelCertficates.webp', bio: { en: ' knows World\'s every corner and loves sharing hidden gems with guests.', am: ' የሆሳዕናን ሁሉንም ጥልቅ ይወቃል።', had: 'Knows World well.' } },
   { name: 'Dr. Kidane Alebachew', role: { en: 'Co-Owner', am: 'ባለቤት', had: 'Manager' }, image: '/assets/Images/people/dewlea.webp', bio: { en: ' leads our housekeeping team with a quiet, meticulous care.', am: ' የቤት ጥበቃ ቡድንን ትመራለች።', had: 'Leads housekeeping team.' } },
 ];
   
@@ -355,7 +355,7 @@ export const nearbySites = [
 
 export const t = {
   nav: {
-    brand: { en: 'Kal Hotel Hossana', am: 'ቃል ሆቴል ሆሳዕና', had: 'Kal Hotel Hossana' },
+    brand: { en: 'Kal Hotel', am: 'ቃል ሆቴል', had: 'Kal Hotel' },
     home: { en: 'Home', am: 'መነሻ', had: 'Wode' },
     rooms: { en: 'Rooms', am: 'ክፍሎች', had: 'Baatte' },
     menu: { en: 'Menu', am: 'ሜኑ', had: 'Mennu' },
@@ -371,7 +371,7 @@ export const t = {
     title1: { en: 'Stay awhile.', am: ' ', had: 'Xiqqa baaru.' },
     title2: { en: 'Feel at home.', am: 'ከቤትዎ ውጭ ሁለተኛ ቤትዎ።', had: 'Lampe geeshsha.' },
     welcome: { en: 'Welcome to Kal Hotel.', am: 'እንኳን ወደ ቃል ሆቴል በደህና መጡ።', had: 'Lemma gidaa welcome.' },
-    copy: { en: 'A quiet, considered hotel in the heart of Hossana. Come for the view, stay for the warmth.', am: 'በሆሳዕና እምብርት ጥራት ያለው ሆቴል።', had: 'Hossana giddo quiet hotel.' },
+    copy: { en: 'A quiet, considered hotel in the heart of World. Come for the view, stay for the warmth.', am: 'በሆሳዕና እምብርት ጥራት ያለው ሆቴል።', had: 'World giddo quiet hotel.' },
     cta1: { en: 'Find your room', am: 'አልጋዎን ያግኙ', had: 'Baatta kaawi' },
     cta2: { en: 'Watch our story', am: 'ታሪካችንን ይመልከቱ', had: 'Story aayi' },
     scroll: { en: 'Scroll to explore', am: 'ወደታች', had: 'Xiiwa aayi' },
@@ -411,13 +411,13 @@ export const t = {
     galleryTitle2: { en: 'Leave a little lighter.', am: 'ትንሽ ቀላል ይውጡ።', had: 'Xiqqa fayle ba\'a.' },
   },
   footer: {
-    tagline: { en: 'Thoughtful stays in the heart of Hossana.', am: 'በሆሳዕና ልብ ውስጥ ጥንቃቄ ያለው ቆይታ።', had: 'Hossana giddo thoughtful stay.' },
-    location: { en: 'Hossana, Ethiopia', am: 'ሆሳዕና፣ ኢትዮጵያ', had: 'Hossana, Ethiopia' },
+    tagline: { en: 'Thoughtful stays in the heart of World.', am: 'በሆሳዕና ልብ ውስጥ ጥንቃቄ ያለው ቆይታ።', had: 'World giddo thoughtful stay.' },
+    location: { en: 'World, Ethiopia', am: 'ሆሳዕና፣ ኢትዮጵያ', had: 'World, Ethiopia' },
     rights: { en: '© 2026 Kal Hotel', am: '© 2026 ቃል ሆቴል', had: '© 2026 Kal Hotel' },
   },
   rooms: {
     title: { en: 'Our Rooms', am: 'ክፍሎቻችን', had: 'Baatte' },
-    subtitle: { en: 'Each room is designed with calm, comfort, and the warmth of Hossana in mind.', am: 'እያንዳንዱ ክፍል በሰላም እና ምቾት የተዘጋጀ ነው።', had: 'Baatte qoodi calm, comfort.' },
+    subtitle: { en: 'Each room is designed with calm, comfort, and the warmth of World in mind.', am: 'እያንዳንዱ ክፍል በሰላም እና ምቾት የተዘጋጀ ነው።', had: 'Baatte qoodi calm, comfort.' },
     available: { en: 'Available', am: 'ዝግጁ ነው', had: 'Daammu' },
     taken: { en: 'Fully booked', am: 'ሁሉም ተይዟል', had: 'Buxi' },
     from: { en: 'From', am: 'ከ', had: 'Ikkuno' },
@@ -457,15 +457,15 @@ export const t = {
   },
   about: {
     title: { en: 'Our Story', am: 'ታሪካችን', had: 'Story' },
-    subtitle: { en: 'A hotel built on warmth, rooted in Hossana.', am: 'በሞቅ የተገነባ ሆቴል፣ በሆሳዕና የተተከለ።', had: 'Hotel built on warmth, Hossana.' },
+    subtitle: { en: 'A hotel built on warmth, rooted in World.', am: 'በሞቅ የተገነባ ሆቴል፣ በሆሳዕና የተተከለ።', had: 'Hotel built on warmth, World.' },
     historyTitle: { en: 'The Kal Hotel story', am: 'የቃል ሆቴል ታሪክ', had: 'Lemma story' },
-    historyP1: { en: 'Kal Hotel opened its doors in 2002 E.C, the dream of a family who wanted to share the warmth of Hossana with the world. What began as a small guesthouse has grown into a beloved hotel, known for its quiet comfort and genuine hospitality.', am: 'ቃል ሆቴል በ2002 ዓ.ም ተከፈተ፣ የሆሳዕናን ሞቅ ለአለም ለማቀርብ የሚፈልግ የቤተሰብ ህልም ነበር። ከትንሽ መስተንግዶ የጀመረው በተራራ እና በእውነተኛ ምርጥ መጠባበቅ የሚታወቅ ሆቴል ሆኗል።', had: 'Lemma 2002 galatino, family dream.' },
+    historyP1: { en: 'Kal Hotel opened its doors in 2002 E.C, the dream of a family who wanted to share the warmth of World with the world. What began as a small guesthouse has grown into a beloved hotel, known for its quiet comfort and genuine hospitality.', am: 'ቃል ሆቴል በ2002 ዓ.ም ተከፈተ፣ የሆሳዕናን ሞቅ ለአለም ለማቀርብ የሚፈልግ የቤተሰብ ህልም ነበር። ከትንሽ መስተንግዶ የጀመረው በተራራ እና በእውነተኛ ምርጥ መጠባበቅ የሚታወቅ ሆቴል ሆኗል።', had: 'Lemma 2002 galatino, family dream.' },
     historyP2: { en: 'The name "Kal" reflects a welcoming legacy built on warmth and the feeling we want every guest to carry home.', am: 'የቃል ሆቴል ስም በሞቅ እና በተለየ እንኳን ድብልቅ የተገነባ የሰው ልብ እንደሚያምር የመጠባበቅ ትርጉም አለው።', had: 'Kal means welcome and warmth.' },
     valuesTitle: { en: 'What we believe', am: 'የምናምንበት', had: 'Neegi' },
     value1: { en: 'Genuine warmth', am: 'እውነተኛ ሞቅ', had: 'Genuine warmth' },
     value1Desc: { en: 'Every guest is welcomed as family, not as a transaction.', am: 'እያንዳንዱ እንግዳ እንደ ቤተሰብ ይቀበላል።', had: 'Every guest family.' },
     value2: { en: 'Local roots', am: 'የአካባቢ ሥር', had: 'Local roots' },
-    value2Desc: { en: 'We source from Hossana\'s farmers and artisans, and celebrate local culture.', am: 'በሆሳዕና አርሶ አደሮች እና የእጅ ባለሙያዎች የሚቀርቡ ምርቶችን እንደርሳለን እና የአካባቢውን ባህል እናከብራለን።', had: 'Source from Hossana.' },
+    value2Desc: { en: 'We source from World\'s farmers and artisans, and celebrate local culture.', am: 'በሆሳዕና አርሶ አደሮች እና የእጅ ባለሙያዎች የሚቀርቡ ምርቶችን እንደርሳለን እና የአካባቢውን ባህል እናከብራለን።', had: 'Source from World.' },
     value3: { en: 'Quiet comfort', am: 'ጸጥተኛ ምቾት', had: 'Quiet comfort' },
     value3Desc: { en: 'Our spaces are designed for rest — no noise, no rush, just ease.', am: 'ለመውለድ የተዘጋጁ ቦታዎች — ያለ ድምፅ፣ ያለ ትንኮስ።', had: 'Spaces for rest.' },
     teamTitle: { en: 'The people of Kal', am: 'የቃል ሆቴል ሰዎች', had: 'Lemma people' },
@@ -473,7 +473,7 @@ export const t = {
   }, 
   nearby: {
     title: { en: 'Nearby Attractions', am: 'በአቅራቢያ ያሉ ቦታዎች', had: 'Kaareshshu' },
-    subtitle: { en: 'Explore the wonders around Hossana — ancient stones, waterfalls, and mountains.', am: 'በሆሳዕና አካባቢ ያሉ ቦታዎችን ይመልከቱ።', had: 'Explore around Hossana.' },
+    subtitle: { en: 'Explore the wonders around World — ancient stones, waterfalls, and mountains.', am: 'በሆሳዕና አካባቢ ያሉ ቦታዎችን ይመልከቱ።', had: 'Explore around World.' },
     distance: { en: 'from hotel', am: 'ከሆቴል', had: 'hotel ir' },
     visit: { en: 'Plan a visit', am: 'ጉብኝ ያቅዱ', had: 'Visit yaadi' },
     photos: { en: 'View photos', am: 'ፎቶዎችን ይመልከቱ', had: 'Photo aayi' },
